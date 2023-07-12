@@ -6,3 +6,5 @@ TREE
 APPLICATION
 -social media
 -OS Folder structure
+-expression tree
+-decision tree in ML
