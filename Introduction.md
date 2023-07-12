@@ -5,3 +5,4 @@ TREE
 
 APPLICATION
 -social media
+-OS Folder structure
