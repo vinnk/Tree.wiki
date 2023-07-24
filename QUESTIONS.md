@@ -4,3 +4,7 @@
 4. maximum element in a binary tree.
 5. left view of the tree.   (levels, level-order)
 6. right view of a tree.
+7. top view
+8. bottom view
+9. diagonal elements
+10. boundary elements
