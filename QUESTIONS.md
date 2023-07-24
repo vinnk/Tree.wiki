@@ -8,3 +8,7 @@
 8. bottom view
 9. diagonal elements
 10. boundary elements
+11. children sum property
+12. convert binary tree into sum-tree
+13. balanced tree or not (the diff. bw left sub-tree and right sub-tree is not more than 1)
+14. 
