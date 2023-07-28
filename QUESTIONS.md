@@ -18,4 +18,6 @@
 18. Binary tree paths
 19. sum, root to leaf numbers
 20. Binary tree maximum path sum (leaf to leaf)
-21. 
+21. BST : structurally identical?
+22. BST : print 
+23.
